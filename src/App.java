@@ -109,15 +109,7 @@ public class App {
             }
         }
 
-        String programCode;
-        // in this switch-case, i used mode
-        switch (courseChoice) {
-            case 1 -> programCode = "BSIT";
-            case 2 -> programCode = "BSCS";
-            case 3 -> programCode = "BSCpE";
-            case 4 -> programCode = "BMMA";
-            default -> programCode = "N/A";
-        }
+
 
         int totalUnits;
         while (true) {
@@ -199,7 +191,16 @@ public class App {
         } else {
             academicStatus = "ACADEMIC PROBATION";
         }
-
+        
+        String programCode;
+        // in this switch-case, i used mode
+        switch (courseChoice) {
+            case 1 -> programCode = "BSIT";
+            case 2 -> programCode = "BSCS";
+            case 3 -> programCode = "BSCpE";
+            case 4 -> programCode = "BMMA";
+            default -> programCode = "N/A";
+        }
         // For output to btw
         clearConsole();
         Id.Id_GUI(
