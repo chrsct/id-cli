@@ -24,7 +24,7 @@ public class App {
             System.out.print("\nGenerate another ID? (Y/N): ");
             String again = input.nextLine().trim().toUpperCase();
             if (!again.equals("Y")) {
-                System.out.println("Exiting STI ID CLI Goodbye!");
+                System.out.println("Exiting.. Goodbye!");
                 break; // Branching: exits a loop ofc
             }
         }
