@@ -6,7 +6,7 @@ public class Id {
         String programCode, String academicStatus, boolean isPWD,
         byte age, short yearLevel, int remainingUnits,
         long studentNumber, float generalWeightedAverage, double finalBalance
-)   {
+    ) {
         String formattedMiddle = (middleInitial == ' ') ? "" : middleInitial + ".";
         String fullName = "%s, %s %s".formatted(
             lastName.toUpperCase(),
@@ -43,7 +43,7 @@ public class Id {
                 fullName,
                 studentNumber,
                 programCode, yearLevel,
-                age, isPWD ? "YES" : "NO",
+                age,
                 remainingUnits,
                 generalWeightedAverage, academicStatus,
                 finalBalance
