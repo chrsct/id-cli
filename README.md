@@ -20,7 +20,16 @@ It is a java console application that interactively collects student records and
 ## Project Structure
 
 ```text
-src/
-├── App.java
-└── idsys/
-    └── Id.java
+id-cli/
+├── src/
+│   ├── App.java         
+│   └── idsys/
+│       └── Id.java         
+├── run/
+│   ├── linux/
+│   │   └── run.sh        
+│   └── windows/
+│       └── run.bat  
+├── .gitignore
+├── LICENSE
+└── README.md
